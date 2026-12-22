@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+
+    <!-- Título para el navegador y los buscadores -->
+    <title>Ejemplo de etiquetas en HTML</title>
+
+    <!-- Descripción de la página para los buscadores -->
+    <meta name="description" content="Página de ejemplos vistos en la clase 5: Texto en HTML">
+
+    <!-- Palabras clave para los buscadores -->
+    <meta name="keywords" content="p, h1, h2, h3, h4, h5">
+
+    <!-- Autor de la página -->
+    <meta name="author" content="@bienvenidosaez">
+
+    <!-- Favicon de la página -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- Codificación-->
+    <meta charset="UTF-8">
+
+    <!-- Para que la web sea responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Para algunos navegadores móviles -->
+    <meta name="theme-color" content="#1e7bbf">
+
+</head>
+
+<body>
+
+    <h1>Ejemplo de etiquetas en HTML</h1>
+    <h2>Ejemplo de &lt;entities&gt;<em>(Entidades)</em></h2>
+    <p><a href="index.html">👈 Volver atrás</a></p>
+    <hr />
+    
+    <h2>Ejemplo de uso de Entidades</h2>
+    <h2>Entidades en HTML &lt;entities&gt;</h2>
+    <h3><strong>Uso y ejemplos:</strong></h3>
+    <p>
+        En <strong>HTML</strong>, las entidades son secuencias de caracteres que representan símbolos reservados, caracteres especiales o invisibles.<br> 
+        Se usan para evitar que el navegador interpreté el texto como parte de la estructura <strong>HTML</strong>.<br><br>
+        <strong>Caracteres reservados:</strong><br>
+        Algunos caracteres no pueden usarse “a secas” en <strong>HTML</strong> porque serían interpretados como parte de etiquetas o atributos:<br>
+        &lt; , &gt;, &amp;, &quot;, &apos;
+        <br><br>
+        <strong>Uso habitual:</strong><br>
+        Representar símbolos que no están en el teclado local (acentos, diéresis).<br>
+        Evitar que el navegador interprete texto como código <strong>HTML</strong>.<br> 
+        Insertar caracteres especiales como monedas, marcas de registro, etc. 
+>   </p>
+    <h4>Sintaxis de una entidad <strong>HTML</strong>:</h4>
+    <p>
+        Una entidad <strong>HTML</strong> siempre parte de un ampersand (&), seguida del nombre o código de la entidad, y termina con un punto y coma (;)
+    </p>
+        <strong>Ejemplos:</strong>
+    <ul>
+        <li>Nombre: &amp;lt; → &lt </li>
+        <li>Código decimal: &amp;#60; → &#60; </li>
+        <li>Código hexadecimal: &amp;#x3C; → &lt; </li>
+    </ul>
+        <strong>Formatos comunes:</strong>
+    <ul>   
+        <li>Por nombre: &nombre; (ej. &amp;copy; → ©)</li> 
+        <li>Por código decimal: &#n; (ej. &amp;#169; → ©) </li>
+        <li>Por código hex: &#xNN; (ej. &amp;#xA9; → ©) </li>
+    </ul>
+        <strong>Entidades frecuentes:</strong><br>
+    <ul>    
+        &lt; → &amp;lt;<br>
+        &gt; → &amp;gt;<br>
+        & → &amp;amp;<br>
+        &quot; → &amp;quot;<br>
+        &apos; → &amp;apos;<br>
+        &copy; → &amp;copy;<br>
+        &euro; → &amp;euro;<br>
+    </ul>
+       
+    </p>
+
+</body>
+
+</html>
